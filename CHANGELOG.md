@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.15.0](https://github.com/turbopuffer/turbopuffer-java/compare/v2.14.0...v2.15.0) (2026-12-16)
+
+
+### Features
+
+* docs: add an error responses page ([1ca209e](https://github.com/turbopuffer/turbopuffer-java/commit/1ca209e95a7ccaf9542d75772e8df927c8fcfec7))
+
 ## [2.14.0](https://github.com/turbopuffer/turbopuffer-java/compare/v2.13.0...v2.14.0) (2026-12-15)
 
 
